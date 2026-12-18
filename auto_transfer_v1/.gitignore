@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+config.json
+transfer.log
+transfer.log.*
